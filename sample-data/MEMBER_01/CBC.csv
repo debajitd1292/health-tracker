@@ -1,0 +1,6 @@
+parameter_id,parameter_name,unit,reference_min,reference_max,10-01-25,15-06-25,10-12-26
+HB,Hemoglobin,g/dL,12,17,13,12.7,13.4
+WBC,Total WBC count,10^3/uL,4,11,6.8,7.7,6.5
+PLT,Platelet count,10^3/uL,150,450,254.6,267.6,248.7
+RBC,RBC count,10^6/uL,4,6,4.3,4.2,4.5
+HCT,Hematocrit,%,36,50,40.6,39.6,41.7
