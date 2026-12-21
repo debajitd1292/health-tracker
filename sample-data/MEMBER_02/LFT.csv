@@ -1,0 +1,6 @@
+parameter_id,parameter_name,unit,reference_min,reference_max,10-01-25,15-06-25,10-12-26
+ALT,ALT (SGPT),U/L,0,40,23.8,27.8,21.9
+AST,AST (SGOT),U/L,0,40,20.8,24.8,19.9
+TBIL,Total bilirubin,mg/dL,0.2,1.2,0.6,0.7,0.6
+ALB,Albumin,g/dL,3.5,5,4,3.9,4.2
+ALP,Alkaline phosphatase,U/L,40,130,81.8,87.8,78.9
