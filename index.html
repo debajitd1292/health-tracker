@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#102b46">
+  <meta name="description" content="Family Health Tracker — private family health record prototype">
+  <title>Family Health Tracker</title>
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./" aria-label="Family Health Tracker home"><span class="brand-mark">+</span><span>Family Health <b>Tracker</b></span></a>
+    <span class="prototype-tag">PROTOTYPE · SAMPLE DATA</span>
+  </header>
+  <main class="shell">
+    <section class="welcome">
+      <div><p class="eyebrow">FAMILY HEALTH OVERVIEW</p><h1>Your health, <span>in one place.</span></h1><p class="sub">Review vital readings, investigations and health-record history.</p></div>
+      <label class="member-control">Viewing profile
+        <select id="memberSelect" aria-label="Select family member">
+          <option value="MEMBER_01">Sample Member 01</option><option value="MEMBER_02">Sample Member 02</option><option value="MEMBER_03">Sample Member 03</option><option value="MEMBER_04">Sample Member 04</option><option value="MEMBER_05">Sample Member 05</option>
+        </select>
+      </label>
+    </section>
+    <nav class="tabs" aria-label="Health record sections">
+      <button class="tab active" data-view="overview">Overview</button>
+      <button class="tab" data-view="reports">Reports</button>
+      <button class="tab" data-view="images">Images</button>
+      <button class="tab" data-view="prescriptions">Prescriptions</button>
+      <button class="tab" data-view="history">Parameter History</button>
+    </nav>
+    <section id="overviewView" class="view">
+      <div class="section-heading"><div><p class="eyebrow">AT A GLANCE</p><h2>Vitals</h2></div><span class="muted">Select a card to view its trend</span></div>
+      <div id="vitalsGrid" class="vitals-grid"><div class="loading">Loading sample readings…</div></div>
+      <div class="section-heading history-heading"><div><p class="eyebrow">INVESTIGATION RECORDS</p><h2>Parameter history</h2></div><button class="text-button" data-open-history>Explore history →</button></div>
+      <div id="sectionGrid" class="section-grid"></div>
+    </section>
+    <section id="historyView" class="view hidden">
+      <div class="section-heading"><div><p class="eyebrow">INVESTIGATION TRENDS</p><h2>Parameter History</h2></div></div>
+      <div class="history-layout"><aside><label class="field-label" for="sectionSelect">Investigation section</label><select id="sectionSelect"></select><div id="parameterList" class="parameter-list"></div></aside><article id="parameterDetail" class="detail-panel"><p class="muted">Choose a parameter to inspect its readings.</p></article></div>
+    </section>
+    <section id="documentsView" class="view hidden">
+      <div class="section-heading"><div><p class="eyebrow" id="documentEyebrow">RECORDS</p><h2 id="documentTitle">Reports</h2></div></div>
+      <div class="empty-state"><span class="empty-icon">▤</span><h3>No documents in sample data</h3><p>Document upload and private storage will be added in the backend phase. This prototype does not accept or store medical documents.</p></div>
+    </section>
+    <footer><span>Family Health Tracker</span><span>Fictional data for interface testing only · Not for medical decisions</span></footer>
+  </main>
+  <dialog id="chartDialog" class="chart-dialog"><div class="dialog-head"><div><p class="eyebrow">VITAL TREND</p><h2 id="dialogTitle">Vital history</h2></div><button id="closeDialog" class="close-button" aria-label="Close">×</button></div><div id="dialogChart"></div><p class="muted small">Sample readings only. Reference indicators are illustrative and are not a clinical assessment.</p></dialog>
+  <script src="./app.js" defer></script>
+</body>
+</html>
