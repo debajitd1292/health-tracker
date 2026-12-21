@@ -1,0 +1,7 @@
+parameter_id,parameter_name,unit,reference_min,reference_max,10-01-25,15-06-25,10-12-26
+HR,Heart rate,bpm,60,100,73.8,77.8,71.9
+SYS,Systolic blood pressure,mmHg,90,120,117.8,121.8,115.9
+DIA,Diastolic blood pressure,mmHg,60,80,75.8,79.8,73.9
+SPO2,SpO2,%,95,100,97.8,96.8,98.9
+TEMP,Temperature,°C,36.1,37.2,36.5,36.6,36.5
+WEIGHT,Weight,kg,,,73.7,72.7,73.3
