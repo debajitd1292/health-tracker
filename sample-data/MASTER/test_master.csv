@@ -1,0 +1,8 @@
+test_id,category_id,test_name,section_file,active
+TEST_CBC,CAT_HEM,Complete Blood Count,CBC.csv,true
+TEST_LFT,CAT_BIO,Liver Function Test,LFT.csv,true
+TEST_KFT,CAT_BIO,Kidney Function Test,KFT.csv,true
+TEST_TFT,CAT_END,Thyroid Function Test,THYROID.csv,true
+TEST_LIPID,CAT_LIP,Lipid Profile,LIPID_PROFILE.csv,true
+TEST_VITALS,CAT_VIT,Vitals,VITALS.csv,true
+TEST_CUSTOM,,User-defined test,,true
