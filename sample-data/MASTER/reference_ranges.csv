@@ -1,0 +1,29 @@
+parameter_id,unit,reference_min,reference_max,reference_text,source_note
+HB,g/dL,12,17,Illustrative only,Example range; verify against reporting laboratory
+WBC,10^3/uL,4,11,Illustrative only,Example range; verify against reporting laboratory
+PLT,10^3/uL,150,450,Illustrative only,Example range; verify against reporting laboratory
+RBC,10^6/uL,4,6,Illustrative only,Example range; verify against reporting laboratory
+HCT,%,36,50,Illustrative only,Example range; verify against reporting laboratory
+ALT,U/L,0,40,Illustrative only,Example range; verify against reporting laboratory
+AST,U/L,0,40,Illustrative only,Example range; verify against reporting laboratory
+TBIL,mg/dL,0.2,1.2,Illustrative only,Example range; verify against reporting laboratory
+ALB,g/dL,3.5,5,Illustrative only,Example range; verify against reporting laboratory
+ALP,U/L,40,130,Illustrative only,Example range; verify against reporting laboratory
+CREAT,mg/dL,0.6,1.3,Illustrative only,Example range; verify against reporting laboratory
+UREA,mg/dL,15,45,Illustrative only,Example range; verify against reporting laboratory
+BUN,mg/dL,7,20,Illustrative only,Example range; verify against reporting laboratory
+NA,mmol/L,135,145,Illustrative only,Example range; verify against reporting laboratory
+K,mmol/L,3.5,5.1,Illustrative only,Example range; verify against reporting laboratory
+TSH,uIU/mL,0.4,4,Illustrative only,Example range; verify against reporting laboratory
+FT4,ng/dL,0.8,1.8,Illustrative only,Example range; verify against reporting laboratory
+FT3,pg/mL,2.3,4.2,Illustrative only,Example range; verify against reporting laboratory
+TC,mg/dL,0,200,Illustrative target only,Interpret using clinician guidance and risk profile
+TG,mg/dL,0,150,Illustrative target only,Interpret using clinician guidance and fasting status
+HDL,mg/dL,40,999,Illustrative target only,Targets vary by clinical context
+LDL,mg/dL,0,100,Illustrative target only,Targets vary by cardiovascular risk
+HR,bpm,60,100,Illustrative adult resting range only,Context and age matter
+SYS,mmHg,90,120,Illustrative only,Not a diagnostic threshold
+DIA,mmHg,60,80,Illustrative only,Not a diagnostic threshold
+SPO2,%,95,100,Illustrative only,Context and altitude matter
+TEMP,°C,36.1,37.2,Illustrative only,Measurement method matters
+WEIGHT,kg,,,No universal range,Interpret with height and clinical context
