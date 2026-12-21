@@ -1,0 +1,5 @@
+parameter_id,parameter_name,unit,reference_min,reference_max,10-01-25,15-06-25,10-12-26
+TC,Total cholesterol,mg/dL,0,200,182,190,176.1
+TG,Triglycerides,mg/dL,0,150,118,132,110.1
+HDL,HDL cholesterol,mg/dL,40,999,48,46,51.1
+LDL,LDL cholesterol,mg/dL,0,100,110,116,128
