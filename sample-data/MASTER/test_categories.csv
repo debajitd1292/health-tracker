@@ -1,0 +1,7 @@
+category_id,category_name,description,is_custom
+CAT_HEM,Haematology,Blood cell and coagulation investigations,false
+CAT_BIO,Biochemistry,Organ function and metabolic investigations,false
+CAT_END,Endocrinology,Hormonal and thyroid investigations,false
+CAT_LIP,Lipid Profile,Lipid and cardiovascular risk investigations,false
+CAT_VIT,Vitals,Home and clinic vital-sign observations,false
+CAT_CUSTOM,Custom,User-defined investigation category,true
