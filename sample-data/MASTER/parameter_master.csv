@@ -1,0 +1,29 @@
+parameter_id,test_id,parameter_name,default_unit,active
+HB,TEST_CBC,Hemoglobin,g/dL,true
+WBC,TEST_CBC,Total WBC count,10^3/uL,true
+PLT,TEST_CBC,Platelet count,10^3/uL,true
+RBC,TEST_CBC,RBC count,10^6/uL,true
+HCT,TEST_CBC,Hematocrit,%,true
+ALT,TEST_LFT,ALT (SGPT),U/L,true
+AST,TEST_LFT,AST (SGOT),U/L,true
+TBIL,TEST_LFT,Total bilirubin,mg/dL,true
+ALB,TEST_LFT,Albumin,g/dL,true
+ALP,TEST_LFT,Alkaline phosphatase,U/L,true
+CREAT,TEST_KFT,Creatinine,mg/dL,true
+UREA,TEST_KFT,Urea,mg/dL,true
+BUN,TEST_KFT,Blood urea nitrogen,mg/dL,true
+NA,TEST_KFT,Sodium,mmol/L,true
+K,TEST_KFT,Potassium,mmol/L,true
+TSH,TEST_TFT,TSH,uIU/mL,true
+FT4,TEST_TFT,Free T4,ng/dL,true
+FT3,TEST_TFT,Free T3,pg/mL,true
+TC,TEST_LIPID,Total cholesterol,mg/dL,true
+TG,TEST_LIPID,Triglycerides,mg/dL,true
+HDL,TEST_LIPID,HDL cholesterol,mg/dL,true
+LDL,TEST_LIPID,LDL cholesterol,mg/dL,true
+HR,TEST_VITALS,Heart rate,bpm,true
+SYS,TEST_VITALS,Systolic blood pressure,mmHg,true
+DIA,TEST_VITALS,Diastolic blood pressure,mmHg,true
+SPO2,TEST_VITALS,SpO2,%,true
+TEMP,TEST_VITALS,Temperature,°C,true
+WEIGHT,TEST_VITALS,Weight,kg,true
